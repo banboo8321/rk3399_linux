@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="banboo8321-rk3399" fetch="https://github.com/banboo8321" />
+
+  <remove-project name="u-boot" />
+  <remove-project name="kernel" />
+
+  <project name="u-boot" path="u-boot" remote="banboo8321-rk3399"
+           revision="4653ddb7ab157238a3dfbfc5bdf4967dad947451"
+           upstream="refs/heads/rk3399/firefly" />
+  <project name="kernel" path="kernel" remote="banboo8321-rk3399"
+           revision="545a7503a139fbb81d7ec8dab6c5e5aeb0b15e9d"
+           upstream="refs/heads/rk3399/firefly" />
+</manifest>
